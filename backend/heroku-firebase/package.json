@@ -24,5 +24,11 @@
     "firebase-admin": "^12.1.1",
     "underscore": "1.13.8",
     "@xmldom/xmldom": "^0.9.12"
+  },
+  "overrides": {
+    "@firebase/firestore": {
+      "@grpc/grpc-js": "1.14.6"
+    },
+    "uuid": "11.1.1"
   }
 }
