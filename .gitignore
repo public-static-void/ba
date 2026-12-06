@@ -25,3 +25,6 @@ Thumbs.db
 
 # Raw data directories
 **/data/raw/
+
+# Temporary audit scratch output (recurrent, must not be staged)
+firebase-audit-tmp.txt
